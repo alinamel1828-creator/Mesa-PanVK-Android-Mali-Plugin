@@ -15,5 +15,4 @@ Ready-to-install Vulkan driver APK plugin for **Fold Craft Launcher (FCL)** and 
 
 ## Credits
 - Upstream PanVK Android build: [zenithblue-oss/panvk-kbase](https://github.com)
-- Repackaged & signed for FCL / Zalith Launcher 2 by **swayle50**
-- 
+- Repackaged & signed for FCL / Zalith Launcher 2 by **swayleSD_**
